@@ -1,170 +1,66 @@
+<p align="center"><img src="assets/header.svg" width="100%" alt="Shivam.OS — Shivam Machhi, developer environment"/></p>
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4c1d95,100:7c3aed&height=140&section=header"/>
+<a href="https://www.linkedin.com/in/shivam-machhi">LinkedIn</a> · <a href="https://leetcode.com/u/ShivamMachhi12/">LeetCode</a> · <a href="https://www.credly.com/users/shivam-machhi.c4d44838">Certifications</a> · <a href="https://github.com/ShivamMachhi24?tab=repositories">Repositories</a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&duration=2800&pause=1200&color=A78BFA&center=true&vCenter=true&width=760&lines=Shivam+Machhi;Full+Stack+Developer;AI%2FML+Enthusiast;Computer+Science+Engineering+Student"/>
-</p>
+<img src="assets/terminal.svg" width="100%" alt="Shivam Machhi, B.Tech CSE student at DEPSTAR, CHARUSAT; AI/ML, full-stack and cybersecurity"/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/B.Tech_CSE-DEPSTAR%2C_CHARUSAT-4C1D95?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Based_in-India-7C3AED?style=flat-square"/>
-</p>
+I build software at the intersection of machine learning, security and full-stack development. I enjoy turning complex problems into practical applications. Open to software engineering internships and open-source collaboration.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/shivam-machhi"><img src="https://img.shields.io/badge/LinkedIn-Connect-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/ShivamMachhi24"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.credly.com/users/shivam-machhi.c4d44838"><img src="https://img.shields.io/badge/Credly-Certifications-7C3AED?style=for-the-badge&logo=credly&logoColor=white"/></a>
-</p>
+<img src="assets/modules.svg" width="100%" alt="AI, web, security and mobile development modules"/>
 
----
+### Installed technologies
 
-## ABOUT
-
-**I'm an aspiring Software Engineer and AI/ML enthusiast** with a foundation in full-stack development and applied machine learning. Currently pursuing a B.Tech in Computer Science Engineering at **DEPSTAR, CHARUSAT**.
-
-My project work spans systems that make sense of unverified or noisy data — flagging altered image copies, classifying real news from fabricated news, and routing logistics through real-world constraints. Full-stack when the problem needs a product around it, ML when it needs a model underneath.
-
-**Open to:** Software Engineering Internships · Full-Time SDE Roles · Open Source Collaboration
-
----
-
-## TECH STACK
-
-**Languages**
-<p><img src="https://skillicons.dev/icons?i=java,python,javascript&theme=dark"/></p>
-
-**Frontend**
-<p><img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark"/></p>
-
-**Backend & Databases**
-<p><img src="https://skillicons.dev/icons?i=nodejs,express,flask,mongodb,mysql&theme=dark"/></p>
-
-**Tools & Platforms**
-<p><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/></p>
-
----
-
-## Featured Projects
-
-**AssetGuard — AI-Powered Digital Asset Protection System**
-> Detects unauthorized copies of an image by comparing perceptual and DCT hashes instead of exact-match comparison, so edited or recompressed duplicates still get flagged.
-
-| Attribute | Detail |
+| Module | Stack |
 |---|---|
-| **Stack** | React · Node.js · MongoDB · Perceptual Hashing · DCT Hashing |
-| **Detection method** | Hamming distance similarity scoring |
-| **Repository** | [github.com/ShivamMachhi24/assetguard](https://github.com/ShivamMachhi24/assetguard) |
+| Languages | <img src="https://skillicons.dev/icons?i=python,java,cpp,cs,js,kotlin" alt="Python, Java, C++, C#, JavaScript, Kotlin"/> |
+| Web | <img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,fastapi,dotnet" alt="React, Node, Express, Flask, FastAPI, .NET"/> |
+| Data & AI | <img src="https://skillicons.dev/icons?i=pytorch,sklearn,mongodb,mysql,firebase" alt="PyTorch, scikit-learn, MongoDB, MySQL, Firebase"/> |
+| Tools | <img src="https://skillicons.dev/icons?i=git,docker,linux,vscode,androidstudio,postman" alt="Git, Docker, Linux, VS Code, Android Studio, Postman"/> |
 
-**News Credibility Scorer — AI-Based Fake News Detection**
-> Classifies news articles as likely real or fake using a Logistic Regression model trained on 44,000+ articles, with a confidence score and reliability tier attached to each prediction.
+## 03 / Project registry
 
-| Attribute | Detail |
-|---|---|
-| **Stack** | Python · Flask · TF-IDF · Logistic Regression · scikit-learn |
-| **Extra signal** | Confidence scoring with reliability tiers |
-| **Repository** | [github.com/ShivamMachhi24/News-Detection--main](https://github.com/ShivamMachhi24/News-Detection--main) |
+<a href="https://github.com/ShivamMachhi24/assetguard"><img width="49%" src="assets/project-1.svg" alt="AssetGuard — image similarity detection"/></a>
+<a href="https://github.com/ShivamMachhi24/stegoguard-cnn"><img width="49%" src="assets/project-2.svg" alt="StegoGuard-CNN — steganalysis research"/></a>
+<a href="https://github.com/ShivamMachhi24/News-Detection--main"><img width="49%" src="assets/project-3.svg" alt="News Credibility Scorer — NLP classification"/></a>
+<a href="https://github.com/ShivamMachhi24/itue301-exam-d25dcs153-C"><img width="49%" src="assets/project-4.svg" alt="MediSlot — appointment management"/></a>
+<img width="49%" src="assets/project-5.svg" alt="SecureEye — Android in-app PIN attempt detection"/>
 
----
+## 04 / Experience log
 
-## Experience
-
-**Software Development Intern — Dhavat Infotech Private Limited**
+**Software Development Intern — Dhavat Infotech Private Limited**  
 `May 2026 – July 2026`
 
-Worked on a web-based creative poster design tool built with ASP.NET MVC. Designed and implemented workspace management, template editing, layer management, and poster export functionality, and integrated SQL Server for data management following MVC architecture.
+Worked on an ASP.NET MVC creative poster design application, including workspace management, template editing, layer management, poster export and SQL Server integration.
 
-`ASP.NET MVC` `C#` `SQL Server` `HTML` `CSS` `JavaScript` `jQuery` `Bootstrap` `Entity Framework` `Visual Studio 2022`
+`C#` `ASP.NET MVC` `SQL Server` `Entity Framework` `JavaScript` `Bootstrap`
 
----
+**Education:** B.Tech CSE — DEPSTAR, CHARUSAT · Diploma in Computer Engineering — 9.05 CGPA
 
-## Certifications
-
-All verified certifications are on my Credly profile:
-🔗 **[View Certifications](https://www.credly.com/users/shivam-machhi.c4d44838)**
-
----
-
-## Coding Profiles
-
-<p align="center">
-<a href="https://leetcode.com/u/ShivamMachhi12/"><img src="https://img.shields.io/badge/LeetCode-Profile-7C3AED?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
-</p>
-
----
-
-## GitHub Analytics
-
-<p align="center">
-<img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=ShivamMachhi24&show_icons=true&hide_border=true&bg_color=1e1b4b&title_color=A78BFA&text_color=EDE9FE&icon_color=7C3AED&cache_seconds=86400"/>
-<img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ShivamMachhi24&layout=compact&hide_border=true&bg_color=1e1b4b&title_color=A78BFA&text_color=EDE9FE&cache_seconds=86400"/>
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=ShivamMachhi24&hide_border=true&background=1e1b4b&stroke=1e1b4b&ring=7C3AED&fire=A78BFA&currStreakNum=EDE9FE&sideNums=EDE9FE&currStreakLabel=A78BFA&sideLabels=8B85B0&dates=8B85B0"/>
-</p>
-
----
-
-## GitHub Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=ShivamMachhi24&theme=tokyonight&no-frame=true&margin-w=12&row=2&column=4"/>
-</p>
-
----
-
-## Contribution Activity
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShivamMachhi24&hide_border=true&bg_color=1e1b4b&color=A78BFA&line=7C3AED&point=EDE9FE&title_color=A78BFA&text_color=EDE9FE"/>
-</p>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShivamMachhi24/ShivamMachhi24/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShivamMachhi24/ShivamMachhi24/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/ShivamMachhi24/ShivamMachhi24/output/github-contribution-grid-snake.svg" />
-</picture>
-</p>
-
----
-
-## Current Focus
+## 05 / Development roadmap
 
 ```text
-Learning:
-  - Cloud Computing & AWS
-  - System Design
-  - Advanced Data Structures & Algorithms
-
-Building:
-  - AI-assisted verification and classification tools
-  - Full-stack products wrapped around ML models
-
-Exploring:
-  - Applied NLP and transformer-based systems
-
-Open To:
-  - Software Engineering Internships
-  - Full-Time SDE Roles
-  - Open Source Collaboration
+LEARNING    > AWS & Cloud Computing / System Design / DSA
+BUILDING    > AI-powered applications / Full-stack systems
+EXPLORING   > Applied NLP / Deep Learning / Cybersecurity
 ```
 
----
-
-## Connect
+## 06 / System telemetry
 
 <p align="center">
-<a href="https://github.com/ShivamMachhi24"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/shivam-machhi"><img src="https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://leetcode.com/u/ShivamMachhi12/"><img src="https://img.shields.io/badge/LeetCode-7C3AED?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
-<a href="https://www.credly.com/users/shivam-machhi.c4d44838"><img src="https://img.shields.io/badge/Credly-A78BFA?style=for-the-badge&logo=credly&logoColor=white"/></a>
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=ShivamMachhi24&amp;show_icons=true&amp;hide_border=true&amp;bg_color=080d16&amp;title_color=A78BFA&amp;text_color=C9D1D9&amp;icon_color=38BDF8" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ShivamMachhi24&amp;layout=compact&amp;hide_border=true&amp;bg_color=080d16&amp;title_color=A78BFA&amp;text_color=C9D1D9" alt="Top languages"/>
 </p>
 
-<p align="center"><i>Building things that verify, classify, and route.</i></p>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ShivamMachhi24&amp;hide_border=true&amp;bg_color=080d16&amp;color=A78BFA&amp;line=6366F1&amp;point=38BDF8" alt="GitHub activity graph"/>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4c1d95,100:7c3aed&height=100&section=footer"/>
-</p>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShivamMachhi24/ShivamMachhi24/output/github-contribution-grid-snake-dark.svg"/>
+<img width="100%" src="https://raw.githubusercontent.com/ShivamMachhi24/ShivamMachhi24/output/github-contribution-grid-snake.svg" alt="Contribution snake"/>
+</picture>
 
+<!-- After the 3D workflow succeeds, uncomment the following line:
+<img width="100%" src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution city"/>
+-->
+
+<img src="assets/footer.svg" width="100%" alt="Built with curiosity. Powered by code."/>
